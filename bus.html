@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Smart Vehicle Booking</title>
+
+<style>
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #dfeafa;
+}
+
+/* Header */
+header {
+    background: #1e3a8a;
+    color: white;
+    padding: 15px;
+    text-align: center;
+}
+
+/* Container */
+.container {
+    width: 90%;
+    max-width: 1000px;
+    margin: 20px auto;
+}
+
+/* Card Style */
+.card {
+    background: white;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* Inputs */
+input, select, button {
+    padding: 10px;
+    margin: 8px 0;
+    width: 100%;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+button {
+    background: #1e3a8a;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #2563eb;
+}
+
+/* Seat Layout */
+.seats {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.seat {
+    padding: 15px;
+    text-align: center;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.available {
+    background: #22c55e;
+    color: white;
+}
+
+.booked {
+    background: #ef4444;
+    color: white;
+}
+
+.selected {
+    background: #facc15;
+    color: black;
+}
+
+/* Map placeholder */
+.map {
+    height: 200px;
+    background: #d1d5db;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Smart Vehicle Booking System</h1>
+</header>
+
+<div class="container">
+
+    <!-- Sign In -->
+    <div class="card">
+        <h2>Sign In</h2>
+        <input type="email" placeholder="Email">
+        <input type="password" placeholder="Password">
+        <button>Login</button>
+    </div>
+
+    <!-- Search Route -->
+    <div class="card">
+        <h2>Search Trip</h2>
+        <label>From:</label>
+        <select>
+            <option>Nairobi</option>
+            <option>Mombasa</option>
+            <option>Kisumu</option>
+        </select>
+
+        <label>To:</label>
+        <select>
+            <option>Mombasa</option>
+            <option>Nairobi</option>
+            <option>Nakuru</option>
+            <option>kisumu</option>
+            <option>Tharakanithi north</option>
+        </select>
+
+        <label>Date:</label>
+        <input type="date">
+
+        <button>Search Vehicles</button>
+    </div>
+
+    <!-- Trip Details -->
+    <div class="card">
+        <h2>Trip Details</h2>
+        <p><strong>Departure:</strong> 8:00 AM</p>
+        <p><strong>Arrival:</strong> 2:00 PM</p>
+        <p><strong>Duration:</strong> 6 Hours</p>
+        <p><strong>Price:</strong> KES 1,500</p>
+    </div>
+
+    <!-- Seat Selection -->
+    <div class="card">
+        <h2>Select Your Seat</h2>
+        <div class="seats">
+            <div class="seat available">1</div>
+            <div class="seat available">2</div>
+            <div class="seat booked">3</div>
+            <div class="seat available">4</div>
+            <div class="seat available">5</div>
+            <div class="seat booked">6</div>
+            <div class="seat available">7</div>
+            <div class="seat available">8</div>
+        </div>
+    </div>
+
+    <!-- Map Section -->
+    <div class="card">
+        <h2>Route Map</h2>
+        <div class="map">
+            Map Integration Here
+        </div>
+    </div>
+
+    <!-- Payment Section -->
+    <div class="card">
+        <h2>Payment</h2>
+        <select>
+            <option>M-Pesa</option>
+            <option>Credit/Debit Card</option>
+            <option>PayPal</option>
+        </select>
+        <button>Proceed to Payment</button>
+    </div>
+
+</div>
+
+</body>
+</html>
